@@ -1,0 +1,83 @@
+.navbar-brand{
+    color: rgb(6, 79, 27);
+    font-weight: bolder;
+    font-size: 30px;
+}
+.navbar{
+    position: sticky;
+}
+
+.eve{
+background-image: url(gara.jpg);
+width: 100vw;
+height:350px;
+background-repeat: repeat;
+}
+
+.eve pre{
+font-weight: bolder;
+text-transform: capitalize;
+text-align: center;
+font-size: 15px;
+font-family: cursive;
+color: rgb(6, 0, 11);
+background-color: gold;
+}
+
+h3{
+font-weight: bolder;
+margin-bottom: 0;
+font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+p{
+font-weight: bold;
+margin-top: 0;
+font-family: cursive;
+}
+
+h2{
+font-weight: bolder;
+text-align: center;
+}
+
+.bina{
+display: flex;
+justify-content: space-evenly;
+}
+ 
+ .bina div{
+    background-color: rgb(254, 218, 15);
+margin: 6px;
+text-align: center;
+border-radius: 9px;
+padding: 10px;
+ }
+
+#itu{
+background-color: rgb(248, 218, 72);
+color: #0d0d0d;
+font-weight: bolder;
+text-align: center;
+}
+
+#jia{
+    text-align: center;
+}
+
+footer{
+background-color: #222;
+color: #ffcc00;
+text-align: center;
+padding: 15px;
+font-size: 17px;
+}
+
+button :hover{
+    background-color: mediumblue;
+    color: white;
+}
+
+.navbar{
+    position: sticky;
+}

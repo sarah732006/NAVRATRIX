@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+<link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+<nav class="navbar">
+  <div class="container-fluid">
+    <a class="navbar-brand">Navratix</a>
+    <form class="d-flex" role="search">
+      <input class="form-control me-2" type="search" placeholder="Search for your city" aria-label="Search"/>
+      <button class="btn btn-outline-success" type="submit">Search</button>
+    </form>
+  </div>
+</nav>
+
+<div class="eve">
+<pre>From garba nights to dandiya delights - Book your spot now.</pre>
+</div>
+
+<h2>About Us</h2>
+<p>Welcome to the one - stop destination for all Garba & Dandiya lovers! Our platform brings together  different events across the city so you can explore, choose and reister for your favorite night of dance, music and celebration - all in one place.</p>
+<hr>
+<h2>UPCOMING EVENTS</h2>
+<div class="bina">
+<div id="aki">
+<h5>Ahmeddabad Garba Mahotsav 2025</h5>
+<p>2th to 6th october : GNDC ground</p>
+<button onclick="opendetails('Ahm')">more info</button>
+<br>
+<a onclick="opendetails('reg')">click here for registeration</a>
+</div>
+
+<div id="ani">
+<h5>Delhi dandiya utsav</h5>
+<p>6th to 8th october : nehru satadium</p>
+<button onclick="opendetails('del')">more info</button><br>
+<a onclick="opendetails('reg')">click here for registeration</a>
+</div>
+
+<div id="ino">
+<h5>Mumbai Garba carnival</h5>
+<p>8th to 14th october : goregaon ground</p>
+<button onclick="opendetails('Mum')">more info</button><br>
+<a onclick="opendetails('reg')">click here for registeration</a>
+</div>
+
+</div>
+
+<div id="itu">Explore more events...</div>
+<hr>
+<h2>Get in Touch</h2>
+<p id="jia">Have questions or want list of your event on navratrix?
+  <br>
+  us message orconnect via social media!
+  <br>
+  contact info:
+  <br>
+  <a href="">INSTAGRAM</a>
+  <br>
+ <a href=""> EMAIL</a>
+</p>
+ <hr>
+
+<footer>
+<p>&#169; 2025  Navratix : made with love for the spirit of navratri!!</p>
+</footer>
+
+<script>
+function opendetails(Ahm){
+  window.location.href = Ahm + ".html";
+}
+
+function opendetails(del){
+  window.location.href = del + ".html";
+}
+
+function opendetails(mum){
+  window.location.href = mum + ".html";
+}
+
+function opendetails(reg){
+  window.location.href = reg + ".html";
+}
+
+
+
+</script>
+
+  </body>
+</html>
